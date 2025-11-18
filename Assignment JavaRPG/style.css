@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #1a1a2e;
+    color: #e6e6e6;
+    line-height: 1.6;
+}
+
+.game-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #16213e;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #f8b500;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.game-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+}
+
+.player-panel, .enemy-panel {
+    background-color: #0f3460;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.main-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.story-panel, .action-panel {
+    background-color: #0f3460;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+#story-text {
+    min-height: 150px;
+    padding: 10px;
+    background-color: #16213e;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.canvas-container {
+    background-color: #0f3460;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+}
+
+#game-canvas {
+    background-color: #16213e;
+    border-radius: 4px;
+}
+
+.location-image {
+    background-color: #0f3460;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.location-image img {
+    max-width: 100%;
+    max-height: 200px;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #f8b500;
+    color: #1a1a2e;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ffcc33;
+}
+
+button:disabled {
+    background-color: #666;
+    cursor: not-allowed;
+}
+
+.game-controls {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+#action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#player-image, #enemy-image {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#player-image img, #enemy-image img {
+    max-width: 100%;
+    max-height: 150px;
+    border-radius: 4px;
+}
+
+h2 {
+    color: #f8b500;
+    border-bottom: 1px solid #f8b500;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}

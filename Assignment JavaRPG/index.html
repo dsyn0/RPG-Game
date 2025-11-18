@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy RPG Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Fantasy RPG Adventure</h1>
+        </header>
+        
+        <div class="game-layout">
+            <div class="player-panel">
+                <h2>Player Stats</h2>
+                <div id="player-image">
+                    <img id="player-img" src="" alt="Player">
+                </div>
+                <div id="player-stats">
+                    <p>Name: <span id="player-name">-</span></p>
+                    <p>Class: <span id="player-class">-</span></p>
+                    <p>Level: <span id="player-level">-</span></p>
+                    <p>Health: <span id="player-health">-</span></p>
+                    <p>Attack: <span id="player-attack">-</span></p>
+                    <p>Defense: <span id="player-defense">-</span></p>
+                    <p>Skill: <span id="player-skill">-</span></p>
+                </div>
+                
+                <h2>Inventory</h2>
+                <div id="inventory">
+                    <p>Weapon: <span id="weapon">None</span></p>
+                    <p>Armor: <span id="armor">None</span></p>
+                    <p>Gold: <span id="gold">0</span></p>
+                </div>
+                
+                <div class="game-controls">
+                    <button id="save-game">Save Game</button>
+                    <button id="load-game">Load Game</button>
+                </div>
+            </div>
+            
+            <div class="main-panel">
+                <div class="story-panel">
+                    <h2>Adventure Log</h2>
+                    <div id="story-text">
+                        Welcome to the Fantasy RPG! Choose your character to begin your adventure.
+                    </div>
+                </div>
+                
+                <div class="canvas-container">
+                    <canvas id="game-canvas" width="400" height="200"></canvas>
+                </div>
+                
+                <div class="location-image">
+                    <img id="location-img" src="" alt="Location">
+                </div>
+                
+                <div class="action-panel">
+                    <h2>Actions</h2>
+                    <div id="action-buttons">
+                        <!-- Buttons will be dynamically added here -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="enemy-panel">
+                <h2>Current Enemy</h2>
+                <div id="enemy-image">
+                    <img id="enemy-img" src="" alt="Enemy">
+                </div>
+                <div id="enemy-stats">
+                    <p>Name: <span id="enemy-name">-</span></p>
+                    <p>Health: <span id="enemy-health">-</span></p>
+                    <p>Attack: <span id="enemy-attack">-</span></p>
+                    <p>Defense: <span id="enemy-defense">-</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
